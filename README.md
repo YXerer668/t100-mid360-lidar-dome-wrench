@@ -2,9 +2,10 @@
 
 大疆 **T100 农业无人机**（以及同规格的 **T70P / FlyCart 100 / Livox Mid-360**）激光雷达球罩**锁紧环（`YC.JG.QX004623`）专用 M4 开口抱箍式拆装扳手**。
 
-> **免责声明与实测范围 / Disclaimer & Tested Scope**：
-> * 大疆及览沃官方手册明确不建议用户自行拆卸激光雷达球罩（以防灰尘/水汽进入内部光学组件或影响保修）。本工具仅供过保维修、更换破损球罩或研发拆装参考，使用风险自负。
+> **实测状态与免责声明 / Field Verification & Disclaimer**：
+> * **已在大疆 T100 实体机上实测验证**：采用 Bambu Lab A1 + PETG 打印，一次装机成功拧下咬死的激光雷达球罩锁紧环（`YC.JG.QX004623`）。
 > * 本模型依据览沃官方 `mid-360-asm.stp` 外环尺寸建模，理论上与 **Mid-360 系列**外环几何一致；**但作者目前仅手头有大疆 T100 实体设备，尚未在标准工业版 Livox Mid-360 实物上验证**（且部分工业版 Mid-360 球罩可能采用胶封固定而非可旋拧锁紧环，动手前请先确认）。
+> * 大疆及览沃官方手册明确不建议用户自行拆卸激光雷达球罩（以防灰尘/水汽进入内部光学组件或影响保修）。本工具仅供过保维修、更换破损球罩或研发拆装参考，使用风险自负。
 
 ---
 
@@ -30,11 +31,11 @@
 | **FDM 3D 打印版（推荐优先）** | 1 小时低成本自制、40 齿精准咬合 | `Ø51.30 mm` 开口抱箍 + **40 齿**圆弧微齿（齿顶 `Ø50.84 mm`）+ 背侧 **M4 六角螺母沉孔** + `160 mm` 双柄 + 顶面逆时针松开箭头；平放热床**免支撑** | [`fdm/t100_mid360_dome_wrench_m4.stl`](fdm/t100_mid360_dome_wrench_m4.stl)<br>[`fdm/t100_mid360_dome_wrench_m4.step`](fdm/t100_mid360_dome_wrench_m4.step)<br>[`fdm/t100_mid360_dome_wrench_m4.py`](fdm/t100_mid360_dome_wrench_m4.py) |
 | **CNC 6061 铝合金版** | 无 3D 打印机或需要金属高强度工具 | `10.000 mm` 标厚 6061-T6 板 + 光滑 `Ø51.25 mm` 筒夹内孔（建议内贴一圈 `0.13 mm` 电工胶带防刮增摩）+ 对侧 `2.60 mm` 6061 弹性柔性铰链（收口 1 mm 仅需 ~11 N，安全系数 > 4）+ 仅 1 个侧面光孔（`Ø4.40 mm`） | [`cnc/t100_mid360_dome_wrench_cnc_6061.step`](cnc/t100_mid360_dome_wrench_cnc_6061.step)<br>[`cnc/t100_mid360_dome_wrench_cnc_6061.py`](cnc/t100_mid360_dome_wrench_cnc_6061.py) |
 
-### 预览与干涉验证 / Previews & Fit Check
+### 实拍与干涉验证 / Real Print, Previews & Fit Check
 
-| FDM 40-Tooth Edition (`fdm/`) | Fit Check on Official Mid-360 STEP (`0.000 mm³` interference) | CNC 6061 Aluminum Edition (`cnc/`) |
-| :---: | :---: | :---: |
-| ![FDM Wrench](docs/fdm_wrench_views.png) | ![Fit Check](docs/fit_check_mid360.png) | ![CNC 6061 Wrench](docs/cnc_6061_views.png) |
+| Real PETG Print (Verified on DJI T100) | FDM 40-Tooth CAD (`fdm/`) | Fit Check on Mid-360 STEP (`0.000 mm³`) | CNC 6061 Edition (`cnc/`) |
+| :---: | :---: | :---: | :---: |
+| ![Real Print](docs/real_print_01.jpg) | ![FDM Wrench](docs/fdm_wrench_views.png) | ![Fit Check](docs/fit_check_mid360.png) | ![CNC 6061 Wrench](docs/cnc_6061_views.png) |
 
 ---
 
